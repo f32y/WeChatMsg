@@ -2,12 +2,11 @@ name: Sync from upstream
 
 on:
   schedule:
-    - cron: '0 18 * * *' # 每天 02:00 北京时间
+    - cron: '0 18 * * *'  # 每天 02:00 北京时间
   workflow_dispatch:
 
 jobs:
   sync:
-    if: github.event.repository.fork == true
     runs-on: ubuntu-latest
 
     steps:
