@@ -26,7 +26,7 @@ jobs:
       - name: Merge upstream changes
         run: |
           git checkout master
-          git merge --no-edit upstream/master || (git merge --abort && exit 1)
+          git merge --no-edit --allow-unrelated-histories upstream/master || (git merge --abort && exit 1)
 
       - name: Push to origin
         run: |
