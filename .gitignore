@@ -26,4 +26,3 @@ test*
 wordcloud.html
 .secrets
 run-act-sync.bat
-.github\workflows\sync-upstream.yml
