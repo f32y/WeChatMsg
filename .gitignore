@@ -24,5 +24,3 @@ server
 *.spec
 test*
 wordcloud.html
-.secrets
-run-act-sync.bat
